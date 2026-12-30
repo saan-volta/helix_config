@@ -1,0 +1,85 @@
+# theme  = "monokai_pro"
+# theme  = "onelight"
+
+
+[keys.normal]
+e = "move_next_word_start"
+E = "move_next_long_word_start"
+w = "move_prev_word_start"
+W = "move_prev_long_word_start"
+
+k = "move_visual_line_down"
+i = "move_visual_line_up"
+j = "move_char_left"
+z = "undo"
+Z = "redo"
+# c = "yank"
+u = "insert_mode"
+U = "insert_at_line_start"
+
+h = "repeat_last_motion"
+L = "keep_selections"
+I = [
+  "delete_selection",
+  "move_visual_line_up",
+  "paste_before"
+]
+K = [
+  "delete_selection",
+  "move_visual_line_down",
+  "paste_before"
+]
+# y = "no_op"
+
+[keys.normal.b] 
+b = "align_view_center"
+m = "align_view_middle"
+k = "align_view_top"
+i = "align_view_bottom"
+C-f = "page_down"
+C-b = "page_up"
+I = "page_cursor_half_up"
+K = "page_cursor_half_down"
+
+[keys.normal.space.w]
+j = "jump_view_left"
+left = "jump_view_left"
+i = "jump_view_up"
+up = "jump_view_up"
+k = "jump_view_down"
+down = "jump_view_down"
+
+[keys.normal.space.t]
+d = ":theme monokai_pro"
+l = ":theme onelight"
+
+
+[keys.select]
+
+e = "extend_next_word_start"
+E = "extend_next_long_word_start"
+w = "extend_prev_word_start"
+W = "extend_prev_long_word_start"
+
+k = "extend_visual_line_down"
+i = "extend_visual_line_up"
+j = "extend_char_left"
+z = "undo"
+Z = "redo"
+u = "insert_mode"
+
+h = "repeat_last_motion"
+L = "keep_selections"
+
+I = [
+  "delete_selection",
+  "move_visual_line_up",
+  "paste_before"
+]
+K = [
+  "delete_selection",
+  "paste_after"
+]
+
+
+
